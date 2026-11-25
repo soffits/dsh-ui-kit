@@ -1,3 +1,5 @@
+> **Moved.** This package is now part of [@soffits/dsh-plugin-sdk](https://github.com/soffits/dsh-plugin-sdk) (`ui/`), with its history. This repository is archived.
+
 # @soffits/dsh-ui-kit
 
 Small shared pieces for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin pages. DSH already gives plugins its own controls through `@deepseek-ai/dsh-client-ui-primitives` (Button, Tag, Pill, StateDot, Tooltip and the rest), and you should use those first. This kit only adds what pages that show live data keep needing and DSH doesn't have:
